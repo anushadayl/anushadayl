@@ -17,7 +17,6 @@
 - **[ArgueWithMe](https://github.com/anushadayl/ArgueWithMe)** · Connect 4 and Othello AI with alpha-beta search, inspectable move explanations, and a challenge flow. Next.js · FastAPI.
 - **[Credit Card Fraud Detection](https://github.com/anushadayl/credit-card-fraud-ml)** · Imbalanced classification experiment with fold-aware preprocessing, validation-based threshold selection, and held-out evaluation. PyTorch · scikit-learn.
 - **[Neural Networks from Scratch](https://github.com/anushadayl/neural-nets-from-scratch)** · Notebooks exploring autograd, multilayer perceptrons, and character-level language models.
-- **[Pixel Art Editor](https://github.com/anushadayl/pixel-art-editor)** · Browser-based pixel-art editor with painting and PNG export.
 
 ## Research & publication
 
