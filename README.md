@@ -1,6 +1,6 @@
 # Anusha Dayal
 
-**B.Tech CSE (Data Science) student at Manipal University Jaipur** focused on machine learning, computer vision, and rigorous evaluation. I like building reproducible experiments, debugging systems, and making model behavior easier to inspect.
+**B.Tech CSE (Data Science) student at Manipal University Jaipur** working across machine learning, computer vision, and applied AI. I enjoy building reproducible experiments, debugging systems, and making model behavior easier to inspect.
 
 ## Experience
 
@@ -14,9 +14,10 @@
 
 ## Selected projects
 
+- **[Temporal Robustness in Landslide Detection](https://github.com/anushadayl/landslide-temporal-robustness)** · Studied temporal-shift sensitivity in Sentinel-2 landslide segmentation and evaluated paired augmentation effects with bootstrap confidence intervals. Submitted to a conference; decision pending.
+- **[City Intelligence · SIH](https://github.com/anushadayl/CityIntelligence-SIH)** · College-selected Smart India Hackathon presentation-round prototype for multi-camera traffic intelligence. React dashboard, FastAPI inference service, and YOLO/EasyOCR pipeline.
 - **[ArgueWithMe](https://github.com/anushadayl/ArgueWithMe)** · Connect 4 and Othello AI with alpha-beta search, inspectable move explanations, and a challenge flow. Next.js · FastAPI.
 - **[Credit Card Fraud Detection](https://github.com/anushadayl/credit-card-fraud-ml)** · Imbalanced classification experiment with fold-aware preprocessing, validation-based threshold selection, and held-out evaluation. PyTorch · scikit-learn.
-- **[Neural Networks from Scratch](https://github.com/anushadayl/neural-nets-from-scratch)** · Notebooks exploring autograd, multilayer perceptrons, and character-level language models.
 
 ## Research & publication
 
