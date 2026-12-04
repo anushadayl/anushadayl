@@ -15,7 +15,7 @@
 ## Selected projects
 
 - **[Temporal Robustness in Landslide Detection](https://github.com/anushadayl/landslide-temporal-robustness)** · Studied temporal-shift sensitivity in Sentinel-2 landslide segmentation and evaluated paired augmentation effects with bootstrap confidence intervals. Submitted to a conference; decision pending.
-- **[City Intelligence · SIH](https://github.com/anushadayl/CityIntelligence-SIH)** · College-selected Smart India Hackathon presentation-round prototype for multi-camera traffic intelligence. React dashboard, FastAPI inference service, and YOLO/EasyOCR pipeline.
+- **[City Intelligence · SIH](https://github.com/anushadayl/CityIntelligence-SIH)** · Team project selected by our college for the SIH presentation round. The React dashboard currently demonstrates scripted events; a separate optional FastAPI/YOLO/EasyOCR inference path requires local weights and is not connected to the UI.
 - **[ArgueWithMe](https://github.com/anushadayl/ArgueWithMe)** · Connect 4 and Othello AI with alpha-beta search, inspectable move explanations, and a challenge flow. Next.js · FastAPI.
 - **[Credit Card Fraud Detection](https://github.com/anushadayl/credit-card-fraud-ml)** · Imbalanced classification experiment with fold-aware preprocessing, validation-based threshold selection, and held-out evaluation. PyTorch · scikit-learn.
 
@@ -25,7 +25,7 @@ Co-author of **“Digital Brain Twins for Personalized Neurology: A Review of Wh
 
 ## Skills
 
-Python · PyTorch · scikit-learn · SQL · Java · JavaScript · React · FastAPI · Git · model evaluation · cross-validation · bootstrap confidence intervals · adversarial robustness
+Python · PyTorch · scikit-learn · SQL · Java · JavaScript · React · FastAPI · Git · model evaluation · cross-validation · bootstrap confidence intervals · robustness evaluation
 
 ## Education
 
