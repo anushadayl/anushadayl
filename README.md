@@ -1,9 +1,19 @@
-Hey, I'm Anusha ⋆.˚✮🎧✮˚.⋆
+# Hi, I'm Anusha
 
-Rookie programmer on a mission to turn curiosity into code! I have a budding knowledge of Python, C, and R, and I’m eager to dive into exciting projects, internships, and whatever challenges come my way. Problem-solving is my jam, and I’m constantly exploring new ways to level up my skills.
+I'm a Computer Science (Data Science) student interested in machine learning, computer vision, and model evaluation. I enjoy building experiments and interactive web prototypes.
 
-My dream? To become a data scientist! But I’m also all about experimenting in different fields—because why limit myself when there’s so much to discover?
+## Areas I explore
+- Applied machine learning and model evaluation
+- Computer vision and temporal data
+- Robustness and reproducible research
 
-Beyond the code, you’ll find me fueled by caffeine, lost in books, spinning words into stories, or crocheting my way to relaxation. Whether it’s writing scripts or stitches, I love creating things that spark joy!
+## Selected projects
+- [Neural Networks from Scratch](https://github.com/anushadayl/neural-nets-from-scratch) — notebooks exploring autograd, multilayer perceptrons, and character-level language models.
+- [Pixel Art Editor](https://github.com/anushadayl/pixel-art-editor) — a browser-based canvas editor for simple pixel art.
+- [Pixel Muse](https://github.com/anushadayl/Pixel-Muse-A-generative-gallery) — a canvas playground with image upload, painting, and export.
+- [Crypto Dashboard UI](https://github.com/anushadayl/MagicMiner) — a static dashboard design prototype.
 
-Let’s connect, collaborate, and build something awesome together!
+## Tools
+Python · PyTorch · scikit-learn · SQL · Java · JavaScript · React · FastAPI
+
+Outside code, I enjoy writing and crochet.
